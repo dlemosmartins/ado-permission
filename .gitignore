@@ -1,0 +1,6 @@
+CLAUDE.md
+RUN.md
+.claude/
+__pycache__/
+*.json
+*/**/*.xlsx
